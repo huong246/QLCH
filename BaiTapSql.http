@@ -1,0 +1,6 @@
+@BaiTapSql_HostAddress = http://localhost:5289
+
+GET {{BaiTapSql_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
